@@ -43,3 +43,6 @@
 ### Form
  - .L# (header/detail/footer)
  - .L## (detail - alternating rows)
+
+### Picture
+ - pic.L#

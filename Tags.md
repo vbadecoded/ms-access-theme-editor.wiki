@@ -1,4 +1,4 @@
-#### *Note: Anytime you see an "#", that value can vary from 0-4*
+*Note: Anytime you see an "#", that value can vary from 0-4*
 
 # General rules of thumb to interpret the codes:
  - **contrastBorder** - you want the border to contrast with the back color
